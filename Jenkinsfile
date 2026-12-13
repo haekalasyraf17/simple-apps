@@ -1,5 +1,5 @@
 pipeline {
-    agent { label 'sonar' }
+    agent { label 'devops' }
 
     stages {
         stage('Pull SCM') {
