@@ -5,7 +5,7 @@ pipeline {
         stage('Pull SCM') {
             steps {
                 git branch: 'main',
-                    url: 'https://github.com/haekalasyraf17/simple-apps-haekal.git'
+                    url: 'https://github.com/haekalasyraf17/simple-apps.git'
             }
         }
 
